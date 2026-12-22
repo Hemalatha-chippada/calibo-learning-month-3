@@ -1,41 +1,20 @@
-# Week 11 - Statistics & Introduction to Machine Learning
+# Week 9 - Calibo AI Academy
 
-Week 11 of my learning journey at Calibo AI Academy is currently in progress. This week, I explored statistical concepts and received an introduction to Machine Learning.
+This week, I continued my learning journey as part of the Calibo AI Academy.
 
-## Session 1 - Statistics
-- Introduction to statistical concepts.
-- Understanding statistics in data analysis.
+## Topics Covered
 
-## Session 2 - Statistical Concepts & Practical Implementation
-- Hypothesis testing using the t-table.
-- Confidence intervals using Z-values.
-- Python implementation using NumPy and Pandas.
-- Practical examples to understand statistical concepts.
-- Understanding confidence levels of 90%, 95%, and 99%.
+To be updated.
 
-## Session 3 - Introduction to Machine Learning
-- Introduction to Machine Learning.
-- Understanding basic Machine Learning concepts.
-- Learning how Machine Learning works.
-- Exploring real-world applications of Machine Learning.
+## Work Completed
 
-*Note: Session 3 covered theoretical basics only, without coding.*
-
-## Key Learning Outcomes
-- Improved understanding of statistical concepts.
-- Learned about hypothesis testing and confidence intervals.
-- Connected statistical theory with practical Python examples.
-- Gained introductory knowledge of Machine Learning.
+To be updated.
 
 ## Skills Practiced
-- Statistics
-- Hypothesis Testing
-- Confidence Intervals
-- Python
-- NumPy
-- Pandas
-- Machine Learning Fundamentals
 
-## Status
-**Week 11: In Progress**
+To be updated.
+
+## Learning Journey
+
+Continuing to develop my technical and professional skills through hands-on learning and practice.
 
