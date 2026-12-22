@@ -37,4 +37,4 @@ Week 11 of my learning journey at Calibo AI Academy is currently in progress. Th
 - Machine Learning Fundamentals
 
 ## Status
-**Week 11: In Progress**
+**Week 11: Completed**
