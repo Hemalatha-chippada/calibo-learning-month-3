@@ -19,7 +19,14 @@ Week 11 of my learning journey at Calibo AI Academy is currently in progress. Th
 - Learning how Machine Learning works.
 - Exploring real-world applications of Machine Learning.
 
-*Note: Session 3 covered theoretical basics only, without coding.*
+## Machine Learning - Linear Regression
+
+- Introduction to Linear Regression.
+- Understanding the relationship between Experience (X) and Salary (Y).
+- Linear Regression equation: Y = mX + C.
+- Understanding the regression line.
+- Introduction to the Cost Function (Mean Squared Error - MSE).
+- Understanding how Linear Regression helps predict values.
 
 ## Key Learning Outcomes
 - Improved understanding of statistical concepts.
